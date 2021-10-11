@@ -1,5 +1,12 @@
 **Before diving into the exercises, please read the [General Guidelines](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Exercises%3A-General-guidelines/)**
 
+In this first series of exercises, we will implement the basic version of our workflow: 
+
+* align reads to a reference genome
+* sort and index the resulting alignment files
+* call genomic variants from the sorted alignment files
+* process the variant calling results to generate a table of substitution counts
+
 ***
 
 ### Exercise 1
