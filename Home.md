@@ -1,7 +1,11 @@
-Welcome to the official wiki for the virtual workshop **Snakemake for reproducible analyses** at SIB-days 2020.
+Welcome to the official wiki for the virtual workshop **Snakemake for reproducible analyses** which is taking place at UNIL on October 14th 2021.
 
 In this wiki, you will find all the information presented during the workshop, sometimes with additional details and references to the official Snakemake's documentation. You will also find detailed information about the exercises for each section, as well as hints for the difficult parts.
 
 All information in the current version of this wiki is based on the [official documentation](https://snakemake.readthedocs.io/en/v6.9.1/) for Snakemake version `6.9.1`. 
 
-Direct links to exercises: [here](Exercises)
+Direct links to exercises: 
+
+* [Guidelines](Exercises)
+* [Series 1](Exercises---Series-1)
+* [Series 2](Exercises---Series-2)
