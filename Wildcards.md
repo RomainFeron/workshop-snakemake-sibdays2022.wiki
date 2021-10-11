@@ -70,7 +70,7 @@ One way to solve this issue is to use **wildcard constraints**. In short, values
 By default, wildcards match the regular expression `.+`, meaning "1 or more occurrences of any character except newline". Let's implement a constraint so that wildcards in the previous rules are always resolved as `sample='sample_1', treatment='control'`. There are two main ways to do that:
 
 * Specify that the value of the `sample` wildcard always follows the pattern `sample_<number>`. This pattern would be implemented as `sample_[\d]+` ('sample' followed by any number of digits).
-* Specify that the value of the `treatment` wildcard cannot contain the character **"_"**. This pattern would be implemented as `[^_]+` (any character except '_').
+* Specify that the value of the `treatment` wildcard cannot contain the character **"_"**. This pattern would be implemented as `[^_]+` (any character except **"_"**).
 
 Wildcard constraints can be defined for a single rule using the directive `wildcard_constraints: <pattern>`. There can be multiple constraints for a single rule:
 
