@@ -1,7 +1,5 @@
 ### [Exercises: General guidelines](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Exercises:-General-guidelines)
 
-### [Exercises](Exercises)
-
 ### Basic concepts 
 * [Defining rules](Defining-rules)
 * [Rule dependencies](Rule-dependencies)
@@ -11,6 +9,8 @@
 * [Non-file rule parameters](Non-file-rule-parameters)
 * [Executing Python code](Executing-Python-code)
 
+### [Exercises](Exercises---Series-1)
+
 ### Advanced concepts
 * [Config files](Config-files)
 * [Functions as input and output for rules](Functions-as-input-and-output-for-rules)
@@ -18,6 +18,8 @@
 * [Modularization: snakefiles](https://github.com/RomainFeron/snakemake_workshop/wiki/Modularization:-snakefiles-and-subworkflows)
 * [Automatic software deployment with Conda](Automatic-software-deployment-with-Conda)
 * [Workflow organization: guidelines and good practices](https://github.com/RomainFeron/snakemake_workshop/wiki/Workflow-organization:-guidelines-and-good-practices)
+
+### [Exercises](Exercises---Series-2)
 
 ### Additional advanced concepts
 * [Special output types](Special-output-types)
