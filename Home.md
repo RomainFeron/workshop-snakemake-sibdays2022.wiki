@@ -2,6 +2,6 @@ Welcome to the official wiki for the virtual workshop **Snakemake for reproducib
 
 In this wiki, you will find all the information presented during the workshop, sometimes with additional details and references to the official Snakemake's documentation. You will also find detailed information about the exercises for each section, as well as hints for the difficult parts.
 
-All information in the current version of this wiki is based on the [official documentation](https://snakemake.readthedocs.io/en/v5.7.4/) for Snakemake version `5.7.4`. 
+All information in the current version of this wiki is based on the [official documentation](https://snakemake.readthedocs.io/en/v6.9.1/) for Snakemake version `6.9.1`. 
 
 Direct links to exercises: [here](Exercises)

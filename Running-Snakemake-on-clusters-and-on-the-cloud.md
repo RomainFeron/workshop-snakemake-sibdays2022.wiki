@@ -2,7 +2,7 @@
 
 Cloud execution is not covered in this workshop; we will only mention that Snakemake has built-in support for cloud execution for Kubernetes, with easy setup for Google Cloud and Amazon Web Service.
 
-For more information, refer to the [corresponding section](https://snakemake.readthedocs.io/en/stable/executable.html#cloud-support) of the official documentation.
+For more information, refer to the [corresponding section](https://snakemake.readthedocs.io/en/v6.9.1/executing/cloud.html) of the official documentation.
 
 ***
 
@@ -20,4 +20,4 @@ For more complex workflows, you can pass job information to the submit command w
 
 When running snakemake with a scheduler, don't forget to specify the maximum number of jobs to run in parallel with the execution parameter `--jobs` (**-j**), otherwise only one job will be submitted at a time!
 
-If you are often executing complex workflows on a cluster, it would be a good idea to make use of an [execution profile](https://github.com/RomainFeron/snakemake_workshop/wiki/Execution-profiles) to specify default values for execution parameters, and to facilitate resources management when submitting jobs for your workflow.
+If you are often executing complex workflows on a cluster, it would be a good idea to make use of an [execution profile](Execution-profiles) to specify default values for execution parameters, and to facilitate resources management when submitting jobs for your workflow.

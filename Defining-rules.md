@@ -70,4 +70,4 @@ rule first_step:
         'echo {input.sample_1}'
 ```
 
-For more detailed information about defining rules, check the [relevant section](https://snakemake.readthedocs.io/en/latest/snakefiles/rules.html#rules) in Snakemake's official documentation.
+For more detailed information about defining rules, check the [relevant section](https://snakemake.readthedocs.io/en/v6.9.1/snakefiles/rules.html) in Snakemake's official documentation.

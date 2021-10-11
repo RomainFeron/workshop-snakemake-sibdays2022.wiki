@@ -1,4 +1,4 @@
-**In case you want to read them again, here are the [General Guidelines](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Exercises%3A-General-guidelines/)**
+**In case you want to read them again, here are the [General Guidelines](Exercises%3A-General-guidelines/)**
 
 In this second series of exercises, we will improve our workflow to make it more customizable, portable and maintainable.
 
@@ -22,7 +22,7 @@ Add a threads directive to the alignment rule, and test its effect.
 
 **Relevant Wiki section**
 
-[Threads, log, and benchmark](https://github.com/RomainFeron/snakemake_workshop/wiki/Advanced-directives:-threads,-log,-and-benchmark)
+[Threads, log, and benchmark](Advanced-directives:-threads,-log,-and-benchmark)
 
 ***
 
@@ -44,7 +44,7 @@ Add a config file to specify parameter values for the workflow, and use it in th
 
 **Relevant Wiki section**
 
-[Config files](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Config-files)
+[Config files](Config-files)
 
 **Hints**
 
@@ -69,7 +69,7 @@ Add a log directive to the alignment rule and the variant calling rule.
 
 **Relevant Wiki section**
 
-[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Advanced-directives:-threads,-log,-and-benchmark)
+[Threads, log, and benchmark](Advanced-directives:-threads,-log,-and-benchmark)
 
 ***
 
@@ -92,7 +92,7 @@ Implement a parameter in the config file to specify samples and associated read 
 
 **Relevant Wiki section**
 
-[Config files](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Config-files)
+[Config files](Config-files)
 
 **Hints**
 
@@ -126,7 +126,7 @@ Update the workflow to make use of Conda environments. You can decide how to org
 
 **Relevant Wiki section**
 
-[Automatic software deployment with Conda](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Automatic-software-deployment-with-Conda)
+[Automatic software deployment with Conda](Automatic-software-deployment-with-Conda)
 
 ***
 
@@ -154,7 +154,7 @@ Break down the workflow in modules in a way that makes sense to you.
 
 **Relevant Wiki section**
 
-[Modularization: snakefiles and subworkflows](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Modularization:-snakefiles-and-subworkflows)
+[Modularization: snakefiles and subworkflows](Modularization:-snakefiles-and-subworkflows)
 
 ***
 
@@ -175,7 +175,7 @@ Organize the workflow directory to follow the official guidelines.
 
 **Relevant Wiki section**
 
-[Workflow organization: guidelines and good practices](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Workflow-organization:-guidelines-and-good-practices)
+[Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
 
 ***
 
@@ -191,7 +191,7 @@ Create an archive of your workflow using Snakemake's built-in functionality
 
 **Relevant Wiki section**
 
-[Workflow organization: guidelines and good practices](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Workflow-organization:-guidelines-and-good-practices)
+[Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
 
 ***
 
