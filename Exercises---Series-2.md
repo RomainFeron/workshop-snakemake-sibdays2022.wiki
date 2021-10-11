@@ -18,7 +18,7 @@ Add a threads directive to the alignment rule, and test its effect.
 
 * The number of threads is given to *bwa mem* with the parameter `-t`
 * Specify a default value of `1` for the number of threads
-* If you are running Snakemake locally, test the effect of the number of threads on the job's runtime. What happens if you do not specify `--cores` when running Snakemake ?
+* If you are running Snakemake locally, test the effect of the number of threads on the job's runtime.
 
 **Relevant Wiki section**
 
