@@ -1,6 +1,6 @@
 **Before diving into the exercises, please read the [General Guidelines](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Exercises%3A-General-guidelines/)**
 
-In this first series of exercises, we will implement the basic version of our workflow: 
+In this first series of exercises, we will implement a simple variant calling workflow to: 
 
 * align reads to a reference genome
 * sort and index the resulting alignment files
