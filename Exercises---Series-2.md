@@ -1,5 +1,8 @@
-**Before diving into the exercises, please read the [General Guidelines](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Exercises%3A-General-guidelines/)**
+**In case you want to read them again, here are the [General Guidelines](https://github.com/RomainFeron/workshop-snakemake-sibdays2020/wiki/Exercises%3A-General-guidelines/)**
 
+In this second series of exercises, we will improve our workflow to make it more customizable, portable and maintainable.
+
+***
 
 ### Exercise 10
 
