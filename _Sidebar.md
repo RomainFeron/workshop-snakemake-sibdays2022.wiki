@@ -1,4 +1,4 @@
-### [Exercises: General guidelines](Exercises:-General-guidelines)
+### [Exercises: General guidelines](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Exercises:-General-guidelines)
 
 ### Basic concepts 
 * [Defining rules](Defining-rules)
@@ -14,10 +14,10 @@
 ### Advanced concepts
 * [Config files](Config-files)
 * [Functions as input and output for rules](Functions-as-input-and-output-for-rules)
-* [Advanced directives: threads, log, and benchmark](Advanced-directives\:-threads,-log,-and-benchmark)
-* [Modularization: snakefiles](Modularization:-snakefiles-and-subworkflows)
+* [Advanced directives: threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Advanced-directives:-threads,-log,-and-benchmark)
+* [Modularization: snakefiles](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Modularization:-snakefiles-and-subworkflows)
 * [Automatic software deployment with Conda](Automatic-software-deployment-with-Conda)
-* [Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
+* [Workflow organization: guidelines and good practices](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Workflow-organization:-guidelines-and-good-practices)
 
 ### [Exercises Series 2](Exercises---Series-2)
 
