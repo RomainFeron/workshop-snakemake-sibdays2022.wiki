@@ -26,7 +26,7 @@ rule first_step:
 
 Now, if we wanted to generate the output `results/sample_1.txt`, we could run snakemake as follows: `snakemake results/sample_1.txt`. Then, when evaluating the workflow, Snakemake would identify that the rule `first_step` can generate this output and replace `{sample}` with `sample_1` everywhere in the definition of `first_step` for this specific job. Wildcards are a powerful tool to make rules more **generic** and therefore simplify a workflow's implementation; the traditional programming equivalent would be implementing a function instead of a code snippet.
 
-Snakemake allows to generate for multiple wildcards values at the same time with the following syntax:
+Snakemake allows to generate outputs for multiple wildcards values at the same time with the following syntax (this is actually a bash shortcut that works for any command):
 
 ```bash
 snakemake results/sample_{1,2,3}.txt
