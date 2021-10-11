@@ -4,7 +4,29 @@ In this second series of exercises, we will improve our workflow to make it more
 
 ***
 
-### Exercise 10
+### Exercise 1
+
+**Context**
+
+When working with real data, the alignment process is computationally expensive; fortunately, it can be parallelized very efficiently. We would like to make use of this property by parallelizing the alignment step in our workflow.
+
+**Task**
+
+Add a threads directive to the alignment rule, and test its effect.
+
+**Details**
+
+* The number of threads is given to *bwa mem* with the parameter `-t`
+* Specify a default value of `1` for the number of threads
+* If you are running Snakemake locally, test the effect of the number of threads on the job's runtime. What happens if you do not specify `--cores` when running Snakemake ?
+
+**Relevant Wiki section**
+
+[Threads, log, and benchmark](https://github.com/RomainFeron/snakemake_workshop/wiki/Advanced-directives:-threads,-log,-and-benchmark)
+
+***
+
+### Exercise 2
 
 **Context**
 
