@@ -6,6 +6,6 @@ All information in the current version of this wiki is based on the [official do
 
 Direct links to exercises: 
 
-* [Guidelines](Exercises)
+* [Guidelines](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Exercises:-General-guidelines)
 * [Series 1](Exercises---Series-1)
 * [Series 2](Exercises---Series-2)
