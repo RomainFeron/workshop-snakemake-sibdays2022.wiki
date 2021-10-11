@@ -9,7 +9,7 @@
 * [Non-file rule parameters](Non-file-rule-parameters)
 * [Executing Python code](Executing-Python-code)
 
-### [Exercises](Exercises---Series-1)
+### [Exercises Series 1](Exercises---Series-1)
 
 ### Advanced concepts
 * [Config files](Config-files)
@@ -19,7 +19,7 @@
 * [Automatic software deployment with Conda](Automatic-software-deployment-with-Conda)
 * [Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
 
-### [Exercises](Exercises---Series-2)
+### [Exercises Series 2](Exercises---Series-2)
 
 ### Additional advanced concepts
 * [Special output types](Special-output-types)
@@ -28,3 +28,4 @@
 * [Running Snakemake on clusters and on the cloud](Running-Snakemake-on-clusters-and-on-the-cloud)
 * [Execution profiles](Execution-profiles)
 * [Data dependent conditional execution](Data-dependent-conditional-execution)
+
