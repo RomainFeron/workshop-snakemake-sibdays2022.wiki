@@ -22,7 +22,7 @@ Add a threads directive to the alignment rule, and test its effect.
 
 **Relevant Wiki section**
 
-[Threads, log, and benchmark](Advanced-directives:-threads,-log,-and-benchmark)
+[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Advanced-directives:-threads,-log,-and-benchmark)
 
 ***
 
@@ -30,7 +30,7 @@ Add a threads directive to the alignment rule, and test its effect.
 
 **Context**
 
-Several rules from our workflow have several parameters. We should make our workflow easily customizable by defining these parameters in a config file.
+Several rules from our workflow use parameters. We would like to make our workflow easily customizable by defining these parameters in a config file.
 
 **Task**
 
@@ -61,15 +61,15 @@ Add a config file to specify parameter values for the workflow, and use it in th
 
 **Context**
 
-Let's make our workflow easier to debug with some logs!
+Currently, the logs of each tool used in the workflow are output to the terminal among Snakemake's own logs. We would like to gather each tool's logs and save them to a file for easier checking and potential debugging.
 
 **Task**
 
-Add a log directive to the alignment rule and the variant calling rule.
+Add a log directive to each rule.
 
 **Relevant Wiki section**
 
-[Threads, log, and benchmark](Advanced-directives:-threads,-log,-and-benchmark)
+[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Advanced-directives:-threads,-log,-and-benchmark)
 
 ***
 
