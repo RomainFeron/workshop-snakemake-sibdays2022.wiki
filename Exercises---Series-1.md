@@ -197,6 +197,7 @@ Then, there is a header line starting with a single "#", that you can skip as we
 <br/> To save the results while processing the file, you could store the counts for each substitution in a dictionary, or even a Defaultdict if you know how to use them.
 </details>
 
+***
 
 ### Exercise 8
 
