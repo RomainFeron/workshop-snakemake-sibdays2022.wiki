@@ -49,7 +49,7 @@ rule first_step:
 
 ***
 
-There can be multiple wildcards in a workflow, and even within a single rule; in this case, all outputs from a rule all need to have the same wildcards.
+There can be multiple wildcards in a workflow, and even within a single rule; in this case, all outputs from the rule need to have the same wildcards.
 
 When using multiple wildcards within a rule, it is common to encounter "ambiguous" wildcards problems. To illustrate this problem, let us consider a rule with the output `results/{sample}_{treatment}.txt`:
 
