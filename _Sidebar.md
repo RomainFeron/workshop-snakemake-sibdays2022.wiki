@@ -14,7 +14,7 @@
 ### Advanced concepts
 * [Config files](Config-files)
 * [Functions as input and output for rules](Functions-as-input-and-output-for-rules)
-* [Advanced directives: threads, log, and benchmark](Advanced-directives:-threads,-log,-and-benchmark)
+* [Advanced directives: threads, log, and benchmark](Advanced-directives\:-threads,-log,-and-benchmark)
 * [Modularization: snakefiles](Modularization:-snakefiles-and-subworkflows)
 * [Automatic software deployment with Conda](Automatic-software-deployment-with-Conda)
 * [Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
