@@ -8,4 +8,4 @@ Direct links to exercises:
 
 * [Guidelines](Exercises:-General-guidelines)
 * [Series 1](Exercises---Series-1)
-* [Series 2](Exercises--Series-2)
+* [Series 2](Exercises---Series-2)
