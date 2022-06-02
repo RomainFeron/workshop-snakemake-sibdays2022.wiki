@@ -45,7 +45,7 @@ The `run` directive can be useful to design wrappers around shell commands or im
 
 ### The 'script' directive
 
-The `script` directive replaces `shell` or `run` and it used to run external scripts. These scripts can be in Python, R, R Markdown, or Julia. We will only cover Python within this workshop; for more information about scripts in other languages, refer to the [scripts section](https://snakemake.readthedocs.io/en/v7.8.1/snakefiles/rules.html#external-scripts) of the official documentation.
+The `script` directive replaces `shell` or `run` and it used to run external scripts. These scripts can be in Python, R, R Markdown, Julia, or Rust. We will only cover Python within this workshop; for more information about scripts in other languages, refer to the [scripts section](https://snakemake.readthedocs.io/en/v7.8.1/snakefiles/rules.html#external-scripts) of the official documentation.
 
 To call a script from the rule, specify the path to the script relative to the rule's snakefile. Within an Python script, all variables and directives from the rule calling the script are accessible via a `snakemake` Python object. This object also contains the workflow's global variables, such as wildcards and config parameters.
 
