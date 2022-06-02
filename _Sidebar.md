@@ -13,7 +13,7 @@
 * [Config files](Config-files)
 * [Functions as input and output for rules](Functions-as-input-and-output-for-rules)
 * [Advanced directives: threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Advanced-directives:-threads,-log,-and-benchmark)
-* [Modularization: snakefiles](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Modularization:-snakefiles-and-subworkflows)
+* [Modularization: snakefiles and modules](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Modularization:-snakefiles-and-modules)
 * [Automatic software deployment with Conda](Automatic-software-deployment-with-Conda)
 * [Workflow organization: guidelines and good practices](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Workflow-organization:-guidelines-and-good-practices)
 
