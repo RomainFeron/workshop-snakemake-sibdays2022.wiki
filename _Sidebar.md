@@ -1,5 +1,3 @@
-### [Exercises: General guidelines](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Exercises:-General-guidelines)
-
 ### [Exercises Series](Exercises---Series)
 
 ### Basic concepts 
