@@ -422,7 +422,7 @@ Break down the workflow in modules in a way that makes sense to you.
 
 **Relevant Wiki section**
 
-[Modularization: snakefiles and subworkflows](Modularization:-snakefiles-and-subworkflows)
+[Modularization: snakefiles and modules](Modularization:-snakefiles-and-modules)
 
 ***
 
