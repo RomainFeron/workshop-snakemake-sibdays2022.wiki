@@ -92,7 +92,7 @@ Implement a rule to sort the BAM files with [Samtools](http://www.htslib.org/doc
 
 **Context**
 
-Just like we did with the reference assembly, it is common to index alignment files to speed up access to specific regions in the alignment.
+Many downstream tools require alignment files to be indexed to speed up access to specific regions in the alignment.
 
 **Task**
 
