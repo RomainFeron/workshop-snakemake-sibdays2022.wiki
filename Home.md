@@ -6,4 +6,4 @@ All information in the current version of this wiki is based on the [official do
 
 Direct links to exercises: 
 
-[Exercises series](Exercises---Series-1)
+[Exercises series](Exercises---Series)

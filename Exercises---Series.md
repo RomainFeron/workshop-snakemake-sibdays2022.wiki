@@ -345,7 +345,7 @@ Add a log directive to each rule.
 
 **Context**
 
-At the moment, samples are defined in a list at the top of the Snakefile (implemented in the first question of the previous [exercises series](Exercises-series-1). To further improve our workflow's usability, we would like to define samples in the config file, so they can easily be added, removed, or modified by the user.
+At the moment, samples are defined in a list at the top of the Snakefile (implemented in the first question). To further improve our workflow's usability, we would like to define samples in the config file, so they can easily be added, removed, or modified by the user.
 
 **Task**
 
