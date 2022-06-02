@@ -2,7 +2,7 @@
 
 Cloud execution is not covered in this workshop; we will only mention that Snakemake has built-in support for cloud execution for Kubernetes, with easy setup for Google Cloud and Amazon Web Service.
 
-For more information, refer to the [corresponding section](https://snakemake.readthedocs.io/en/v6.9.1/executing/cloud.html) of the official documentation.
+For more information, refer to the [corresponding section](https://snakemake.readthedocs.io/en/v7.8.1/executing/cloud.html) of the official documentation.
 
 ***
 

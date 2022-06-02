@@ -1,4 +1,4 @@
-Snakemake has built-in support to handle remote file access for [many protocols](https://snakemake.readthedocs.io/en/v6.9.1/snakefiles/remote_files.html):
+Snakemake has built-in support to handle remote file access for [many protocols](https://snakemake.readthedocs.io/en/v7.8.1/snakefiles/remote_files.html):
 
 ```
 - Amazon Simple Storage Service (AWS S3)
@@ -23,7 +23,7 @@ Using a remote file in a rule requires the following steps:
 * Initialize a remote provider object in the snakefile
 * Declare the input file as remote in the rule with a syntax that depends on the protocol; generally, the syntax looks like this: `input: <remote_provider_object_name>.remote('path/to/file.txt')`
 
-The following example from Snakemake's [documentation](https://snakemake.readthedocs.io/en/v6.9.1/snakefiles/remote_files.html#read-only-web-http-s) shows how to use a remote file over HTTP:
+The following example from Snakemake's [documentation](https://snakemake.readthedocs.io/en/v7.8.1/snakefiles/remote_files.html#read-only-web-http-s) shows how to use a remote file over HTTP:
 
 ```Python
 from snakemake.remote.HTTP import RemoteProvider as HTTPRemoteProvider  # Import provider module

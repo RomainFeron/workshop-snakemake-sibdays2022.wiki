@@ -77,6 +77,6 @@ expand('data/{sample}_{treatment}.tsv, sample=['A', 'B'], treatment=[1, 2]')
 'data/A_1.tsv', 'data/A_2.tsv', 'data/B_1.tsv', 'data/B_2.tsv'
 ```
 
-For more information on extending the expand syntax, for instance to generate something other than the product of two wildcard values, check the [relevant section](https://snakemake.readthedocs.io/en/v6.9.1/snakefiles/rules.html#the-expand-function) in the official documentation.
+For more information on extending the expand syntax, for instance to generate something other than the product of two wildcard values, check the [relevant section](https://snakemake.readthedocs.io/en/v7.8.1/snakefiles/rules.html#the-expand-function) in the official documentation.
 
 
