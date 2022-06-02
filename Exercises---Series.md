@@ -92,24 +92,7 @@ Implement a rule to sort the BAM files with [Samtools](http://www.htslib.org/doc
 
 **Context**
 
-Many downstream tools require alignment files to be indexed to speed up access to specific regions in the alignment.
-
-**Task**
-
-Implement a rule to index the sorted BAM files with [Samtools](http://www.htslib.org/doc/samtools.html).
-
-**Details**
-
-* The command to index BAM files with Samtools is `samtools index <alignment_file>`
-* For this rule, you don't have to specify the output file in the command, as it will be automatically generated. You'll still need to specify the output in the `output` directive! The index file will have the extension `.bam.bai`.
-
-***
-
-### Exercise 5
-
-**Context**
-
-We aligned reads from two samples (**A** and **B**) to the reference assembly, and obtained two sorted and indexed alignment files. We will now call variants from these two files together; the output will be a [VCF](https://en.wikipedia.org/wiki/Variant_Call_Format) file.
+We aligned reads from two samples (**A** and **B**) to the reference assembly, and obtained two sorted alignment files. We will now call variants from these two files together; the output will be a [VCF](https://en.wikipedia.org/wiki/Variant_Call_Format) file.
 
 **Task**
 
@@ -117,7 +100,7 @@ Implement a rule to call genomic variants from the alignment files using [BCFtoo
 
 **Details**
 * The command to generate the VCF file is: `bcftools mpileup -f <assembly_file> <alignment_files> | bcftools call -mv - > <output_file>`
-* Variant calling processes all alignment files together; use concepts from this section to do that. Your rule should also make sure that the alignment files are indexed
+* Variant calling processes all alignment files together; your rule will need to gather sorted BAMs for all samples.
 * The **-v** flag in bcftools call is used to output only variant sites. The **-m** flags specify to use a specific variant calling model (multiallelic and rare variants caller)
 * The output file will have the extension `.vcf`
 
@@ -133,11 +116,27 @@ Implement a rule to call genomic variants from the alignment files using [BCFtoo
   <br/> - Add a list of samples to your Snakefile for convenience.
 </details>
 
-<details>
-  <summary>Ensure alignment files are indexed</summary>
-  <br/>Add the output of the indexing rule as input to the variant calling rule.
-</details>
+***
 
+### Exercise 5
+
+**Context**
+
+We generated a VCF file for two samples, **A** and **B**. We now want to add a third sample, **C**.
+
+**Task**
+
+Generate a VCF file for all three samples **A**, **B**, and **C**.
+
+**Details**
+
+* Add the sample **C** to the workflow.
+* Re-run the workflow; try to remember how Snakemake determines jobs to compute and select your target accordingly. Check what jobs Snakemake is running.
+* You can check what jobs will be executed by Snakemake before running the workflow with a *dry run*.
+
+**Relevant Wiki section**
+
+[Non-file rule parameters](Executing-Workflows)
 
 ***
 
@@ -215,7 +214,7 @@ Then, there is a header line starting with a single "#", that you can skip as we
 
 **Context**
 
-We have a basic implementation of our entire workflow. We have seen how to run Snakemake to generate a given target, and in this case we would run `snakemake <output_of_substitution_count_rule>`. We would like to be able to automatically generate the final output when calling `snakemake` without arguments.
+We now have a basic implementation of our entire workflow. We have seen how to run Snakemake to generate a given target, and in this case we would run `snakemake <output_of_substitution_count_rule>`. We would like to be able to automatically generate the final output when calling `snakemake` without arguments.
 
 **Task**
 
@@ -356,7 +355,6 @@ Implement a parameter in the config file to specify samples and associated read 
 * Add samples as named parameters in the config file; think about how to specify the path to read files
 * Modify the variant calling rule to use sample names from the config file
 * Modify the alignment rule to get the path to the reads file for a sample from the config file
-* Add the sample `C` to the list of samples (reads file path: `data/samples/C.fastq`)
 
 **Relevant Wiki section**
 
