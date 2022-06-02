@@ -1,6 +1,16 @@
-**Before diving into the exercises, please read the [General Guidelines](Exercises%3A-General-guidelines/)**
+## Guidelines
 
-In this first series of exercises, we will implement a simple variant calling workflow to: 
+Over the course of the workshop, we will implement and improve a workflow to align reads to an assembly, call variants from the read alignment results, and compute some statistics on these variants, loosely based on the official Snakemake tutorial. The goal of the workshop is that after the last series of exercises, you will have implemented a simple workflow with commonly used Snakemake features. You will be able to use this workflow as a reference to implement your own workflows in the future.
+
+All the software required by this workflow is already installed as part of the `snakemake-workflow` Conda environment.
+
+Each section of the workshop - apart from the last one - will end with a series of exercises. You should implement these exercises in the `workflow` directory of this repository. You will be free to chose the names and location of output files for the different steps of your workflow, but we recommend that you at least group all outputs from the workflow in a `results` directory within the `workflow` directory. You should not hesitate to modify and overwrite your code from previous questions when specified in an exercise, as we provide clean solutions for each series of exercises in the `solutions` directory.
+
+We will try to cover everything needed for the exercises in the slides, but we wrote a more detailed documentation for each section in this wiki. You should use this documentation as reference when implementing the exercises.
+
+Each series of exercises is divided in multiple questions. We first provide a general explanation on the context behind each question; we then explicitly describe the task and provide details when they are required. We provide hints that should help you with the most challenging parts of some questions. You should first try to solve the problems without using these hints! If something is not clear at any point, please call us and we will do our best to answer your questions.
+
+In this series of exercises, we will implement a simple variant calling workflow to: 
 
 * align reads to a reference genome
 * sort and index the resulting alignment files
@@ -8,6 +18,8 @@ In this first series of exercises, we will implement a simple variant calling wo
 * process the variant calling results to generate a table of substitution counts
 
 ***
+
+## Exercises
 
 ### Exercise 1
 
@@ -24,7 +36,7 @@ Implement a rule to align reads to the already indexed assembly using [BWA](http
 * The reference assembly file is `data/genome.fa`
 * For now, your rule should only align the existing reads file: `data/samples/A.fastq`
 * The command to align reads to an indexed assembly with BWA is: `bwa mem <assembly_file> <reads_file>`
-* BWA mem outputs alignments in the SAM format; usually, it is advised to use the BAM format (a compressed binary version of SAM). SAM files can be converted to BAM with the software [Samtools](http://www.htslib.org/doc/samtools.html); in this case, we can pipe the output of BWA to samtools to obtain a BAM file with the following command: `bwa mem <assembly_file> <reads_file> | samtools view -b > <output_file>`. By default, the results of `samtools view` are output to `stdout`, we need to redirect it to the actual output file with `>`
+* BWA mem outputs alignments in SAM format; usually, it is advised to use the BAM format (a compressed binary version of SAM). SAM files can be converted to BAM with the software [Samtools](http://www.htslib.org/doc/samtools.html); in this case, we can pipe the output of BWA to samtools to obtain a BAM file with the following command: `bwa mem <assembly_file> <reads_file> | samtools view -b > <output_file>`. By default, the results of `samtools view` are output to `stdout`, we need to redirect it to the actual output file with `>`
 * The output file will have the extension `.bam` (don't forget to specify this in the output directive!).
 
 **Relevant Wiki section**
@@ -41,19 +53,19 @@ We have implemented a rule to align reads to a reference, but this rule only wor
 
 **Task**
 
-Generalize the alignment rule to handle any reads file present in `data`. From now on, rules should always be written to handle any relevant input from previous rules.
+Generalize the alignment rule from Exercise 1 to handle any reads file present in `data/samples`, *i.e.* with the format `data/samples/<file_name>.fastq`, and use your updated workflow to aligns reads from `data/samples/B.fastq` to the reference assembly. **From now on, rules should always be written to handle any relevant input from previous rules.**
 
 **Relevant Wiki section**
 
 [Wildcards](Wildcards)
 
 
-**Hint**
+**Hints**
 
 <details>
   <summary>Click to expand</summary>
-  <br/>Use a wildcard to specify the reads file name.
-  <br/>Don't forget the output file extension: '.bam'
+  <br/> - Use a wildcard to specify the reads file name.
+  <br/> - Don't forget the output file extension: '.bam'
 </details>
 
 ***
@@ -62,7 +74,7 @@ Generalize the alignment rule to handle any reads file present in `data`. From n
 
 **Context**
 
-We aligned the reads to the reference and generated BAM files. Many analyses require that BAM files are sorted by genomic coordinates, because sorted BAM files can be processed much more easily than unsorted ones.
+We aligned reads from samples A and B to the reference and generated BAM files. Many analyses require that BAM files are sorted by genomic coordinates, because sorted BAM files can be processed much more easily than unsorted ones.
 
 **Task**
 
@@ -213,7 +225,7 @@ Implement a special rule so that the final output is generated by default when r
 
 <details>
   <summary>Special rules</summary>
-  <br/>Remember how the default target is selected if not specified in command line (see the  <a href="https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Executing-Workflows">Executing Workflows</a>  section). Also, keep in mind that a rule is not required to have an output!
+  <br/>Remember how the default target is selected if not specified in command line (see the  <a href="https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Executing-Workflows">Executing Workflows</a>  section). Also, keep in mind that a rule is not required to have an output!
 </details>
 
 <details>
@@ -223,7 +235,11 @@ Implement a special rule so that the final output is generated by default when r
 
 ***
 
-### Exercise 9
+## Optional exercises
+
+Because of the short format of this workshop, we will not have time to cover some more advanced but still important Snakemake concepts. The exercises below improve and expand the workflow implemented in the exercises series using some common advanced concepts, which are all explained in the wiki. If you finished all the exercises before the end of the workshop, or if you would like to keep practicing on your own later, we encourage you to go through these optional exercises and ask us questions if some point is not clear.
+
+### Optional Exercise 1
 
 **Context**
 
@@ -255,3 +271,200 @@ Visualize the entire workflow’s Directed Acyclic Graph.
 </details>
 
 ***
+
+### Optional Exercise 2
+
+**Context**
+
+When working with real data, the alignment process is computationally expensive; fortunately, it can be parallelized very efficiently. We would like to make use of this property by parallelizing the alignment step in our workflow.
+
+**Task**
+
+Add a threads directive to the alignment rule, and test its effect.
+
+**Details**
+
+* The number of threads is given to *bwa mem* with the parameter `-t`
+* Specify a default value of `1` for the number of threads
+* If you are running Snakemake locally, test the effect of the number of threads on the job's runtime.
+
+**Relevant Wiki section**
+
+[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Advanced-directives:-threads,-log,-and-benchmark)
+
+***
+
+### Optional Exercise 3
+
+**Context**
+
+Several rules from our workflow use parameters. We would like to make our workflow easily customizable by defining these parameters in a config file.
+
+**Task**
+
+Add a config file to specify parameter values for the workflow, and use it in the workflow's definition.
+
+**Details**
+
+* Try to identify the parameters that can be defined in the config file; there are at least three that are listed in the hint below
+* Modify the rules to make use of the config file
+* Remember that the content of the config file is stored in a dictionary named `config`
+
+**Relevant Wiki section**
+
+[Config files](Config-files)
+
+**Hints**
+
+<details>
+  <summary>Parameters to implement</summary>
+  <br/> - Assembly file path
+  <br/> - Number of threads for BWA mem
+  <br/> - Prior mutation rate for bcftools call
+</details>
+
+***
+
+### Optional Exercise 4
+
+**Context**
+
+Currently, the logs of each tool used in the workflow are output to the terminal among Snakemake's own logs. We would like to gather each tool's logs and save them to a file for easier checking and potential debugging.
+
+**Task**
+
+Add a log directive to each rule.
+
+**Relevant Wiki section**
+
+[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Advanced-directives:-threads,-log,-and-benchmark)
+
+***
+
+### Optional Exercise 5
+
+**Context**
+
+At the moment, samples are defined in a list at the top of the Snakefile (implemented in the first question of the previous [exercises series](Exercises-series-1). To further improve our workflow's usability, we would like to define samples in the config file, so they can easily be added, removed, or modified by the user.
+
+**Task**
+
+Implement a parameter in the config file to specify samples and associated read files.
+
+**Details**
+
+* Add samples as named parameters in the config file; think about how to specify the path to read files
+* Modify the variant calling rule to use sample names from the config file
+* Modify the alignment rule to get the path to the reads file for a sample from the config file
+* Add the sample `C` to the list of samples (reads file path: `data/samples/C.fastq`)
+
+**Relevant Wiki section**
+
+[Config files](Config-files)
+
+**Hints**
+
+<details>
+  <summary>Implementing samples in the config file</summary>
+  <br/>There are several ways we could implement this parameter. Here, we recommend adding samples as named parameters with the path to the reads file as value: "<sample>: <path/to/reads/file.fastq>"
+</details>
+
+<details>
+  <summary>Get reads file for a sample from the config file</summary>
+  <br/>For this, you will have to use an input function which returns the path to the reads file from the sample name, which is contained in the value of the wildcard "sample"
+</details>
+
+***
+
+### Optional Exercise 6
+
+**Context**
+
+To make our workflow reproducible, we will make use of the Conda integration feature of Snakemake, so that users do not need to manually manage software dependencies. **Note: the first execution of the workflow after adding Conda environments will take some time, because Conda will have to install all the software**.
+
+**Task**
+
+Update the workflow to make use of Conda environments. You can decide how to organize these environments (single environment for the entire workflow, one environment per rule, ...).
+
+**Details**
+
+* Create one or several conda environment files for your workflow
+* The tools to include in the environment are `bwa` (version 0.7.17), `samtools` (version 1.9), and `bcftools` (version 1.9)
+* Add a conda directive to all rules that use these tools
+
+**Relevant Wiki section**
+
+[Automatic software deployment with Conda](Automatic-software-deployment-with-Conda)
+
+***
+
+### Optional Exercise 7
+
+**Context**
+
+Although our workflow does not implement many rules, we can break it down in modules so that maintaining and extending the workflow is easier in the future. 
+
+**Task**
+
+Break down the workflow in modules in a way that makes sense to you.
+
+**Details**
+
+* Think of the best way to group rules in modules
+* Update the Snakefile to use your new modules
+
+**Hints**
+
+<details>
+  <summary>Suggested organization</summary>
+  <br/>You could group together rules related to alignment and handling of BAM files in one snakefile, and rules related to variant calling and post-processing in another snakefile.
+</details>
+
+**Relevant Wiki section**
+
+[Modularization: snakefiles and subworkflows](Modularization:-snakefiles-and-subworkflows)
+
+***
+
+### Optional Exercise 8
+
+**Context**
+
+After adding conda environments, we now have all the files that will be in the final version of our workflow. It's a good time to organize the directory according to the official guidelines.
+
+**Task**
+
+Organize the workflow directory to follow the official guidelines.
+
+**Details**
+
+* Implement the proper directory structure
+* Name and organize files according to the guidelines; add comments if you would like
+
+**Relevant Wiki section**
+
+[Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
+
+***
+
+### Optional Exercise 9
+
+**Context**
+
+This is it, the workflow is now complete ! All that's left to do is to create an archive for redistribution.
+
+**Task**
+
+Create an archive of your workflow using Snakemake's built-in functionality
+
+**Relevant Wiki section**
+
+[Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
+
+***
+
+**If you followed the workshop to this point, you’ll have a good example of Snakemake workflow that you can use as reference to build your own workflows. Hopefully, you are now familiar with the proper practices to organize, implement, and run a solid Snakemake workflow. There are several additional advanced concepts, and we cannot cover them all. In the next section, we will present the ones we thought are the most important most users.**
+
+**If you are seriously interested in using Snakemake in your own work, it is advised to read the entire documentation once to learn about all the features of Snakemake.**
+
+**Finally, feel free to contact us with any questions about Snakemake. Although we are not official experts and we may not be able to answer your question, we have been using it for some time and we may save you a day or two of head scratching, just because we encountered the exact same problem as you and spent a day scratching our own head ;)**

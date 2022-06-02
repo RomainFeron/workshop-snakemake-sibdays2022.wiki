@@ -22,7 +22,7 @@ Add a threads directive to the alignment rule, and test its effect.
 
 **Relevant Wiki section**
 
-[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Advanced-directives:-threads,-log,-and-benchmark)
+[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Advanced-directives:-threads,-log,-and-benchmark)
 
 ***
 
@@ -69,7 +69,7 @@ Add a log directive to each rule.
 
 **Relevant Wiki section**
 
-[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-unil2021/wiki/Advanced-directives:-threads,-log,-and-benchmark)
+[Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Advanced-directives:-threads,-log,-and-benchmark)
 
 ***
 
