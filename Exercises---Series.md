@@ -136,7 +136,7 @@ Generate a VCF file for all three samples **A**, **B**, and **C**.
 
 **Relevant Wiki section**
 
-[Non-file rule parameters](Executing-Workflows)
+[Executing workflows](Executing-Workflows)
 
 ***
 
