@@ -122,11 +122,11 @@ Implement a rule to call genomic variants from the alignment files using [BCFtoo
 
 **Context**
 
-We generated a VCF file for two samples, **A** and **B**. We now want to add a third sample, **C**.
+We generated a VCF file for two samples, **A** and **B**. We now want to add a third sample, **C**. The reads file for this sample is already provided in the `data` folder.
 
 **Task**
 
-Generate a VCF file for all three samples **A**, **B**, and **C**.
+Generate a VCF file merging all three samples **A**, **B**, and **C**.
 
 **Details**
 
