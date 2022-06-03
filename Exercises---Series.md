@@ -250,7 +250,7 @@ Because of the short format of this workshop, we will not have time to cover som
 
 **Context**
 
-We have now implemented all the steps of our pipeline. We would like to visualize the process with Snakemake's built-in DAG visualization feature.
+We have now implemented all the steps of our workflow. We would like to visualize the process with Snakemake's built-in workflow visualization feature.
 
 **Task**
 
@@ -259,7 +259,7 @@ Visualize the entire workflow’s Directed Acyclic Graph.
 **Details**
 
 * Save the results as a PNG or SVG picture.
-* Specify the right targets to visualize the entire workflow!
+* Check what jobs are actually executed by the workflow with a dry run. How does this affect the DAG?
 
 **Relevant Wiki section**
 
@@ -269,12 +269,13 @@ Visualize the entire workflow’s Directed Acyclic Graph.
 
 <details>
   <summary>Command</summary>
-  <br/> Command: snakemake <targets> --dag | dot -Tpng > dag.png
+  <br/> Command: snakemake --cores 1 --dag | dot -Tpng > dag.png
 </details>
 
 <details>
-  <summary>Targets</summary>
-  <br/> To visualize the entire workflow, you need to specify the results of the substitution count rule.
+  <summary>Jobs</summary>
+  <br/> If you already computed all the outputs of the workflow, steps in the DAG will have dotted lines. This means that the associated jobs will not be run.
+  <br/> To visualize the DAG before running the workflow, add --forceall to the snakemake command to force the execution of all jobs.
 </details>
 
 ***
