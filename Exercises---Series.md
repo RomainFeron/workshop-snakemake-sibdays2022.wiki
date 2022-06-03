@@ -450,7 +450,7 @@ Break down the workflow in modules in a way that makes sense to you.
 
 **Context**
 
-After adding conda environments, we now have all the files that will be in the final version of our workflow. It's a good time to organize the directory according to the official guidelines.
+After adding conda environments and breaking down rules into snakefiles, we now have all the files that will be in the final version of our workflow. It's a good time to organize the directory according to the official guidelines.
 
 **Task**
 
@@ -460,6 +460,7 @@ Organize the workflow directory to follow the official guidelines.
 
 * Implement the proper directory structure
 * Name and organize files according to the guidelines; add comments if you would like
+* Remember that 'external' file paths (inputs, outputs, logs ...) are relative to the directory **from which the workflow is executed** (the base directory containing 'data', 'workflow', and 'config'), but 'internal' file paths (scripts, envs, snakefiles ...) are relative to the file **from which they are called** (*e.g.* 'rules/alignment.smk').
 
 **Relevant Wiki section**
 
