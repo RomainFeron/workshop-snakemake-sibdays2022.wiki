@@ -300,6 +300,13 @@ Add a `threads` directive to the alignment rule and test its effect.
 
 [Threads, log, and benchmark](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Advanced-directives:-threads,-log,-and-benchmark)
 
+**Hint**
+
+<details>
+  <summary>Threads</summary>
+  <br/> Remember that you need to add threads to the snakemake rule but also to the actual bwa command! Just increasing the number of threads in Snakemake will not magically run bwa with multiple threads. You will also need to provide additional cores to snakemake in the snakemake command.
+</details>
+
 ***
 
 ### Optional Exercise 3
