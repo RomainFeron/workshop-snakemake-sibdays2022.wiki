@@ -480,7 +480,7 @@ Create an archive of your workflow using Snakemake's built-in functionality
 
 **Relevant Wiki section**
 
-[Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
+[Workflow organization: guidelines and good practices](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Workflow-organization:-guidelines-and-good-practices)
 
 ***
 
