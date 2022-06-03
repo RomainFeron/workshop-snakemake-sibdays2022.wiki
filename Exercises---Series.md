@@ -442,7 +442,7 @@ Break down the workflow in modules in a way that makes sense to you.
 
 **Relevant Wiki section**
 
-[Modularization: snakefiles and modules](Modularization:-snakefiles-and-modules)
+[Modularization: snakefiles and modules](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Modularization:-snakefiles-and-modules)
 
 ***
 
@@ -464,7 +464,7 @@ Organize the workflow directory to follow the official guidelines.
 
 **Relevant Wiki section**
 
-[Workflow organization: guidelines and good practices](Workflow-organization:-guidelines-and-good-practices)
+[Workflow organization: guidelines and good practices](https://github.com/RomainFeron/workshop-snakemake-sibdays2022/wiki/Workflow-organization:-guidelines-and-good-practices)
 
 ***
 
