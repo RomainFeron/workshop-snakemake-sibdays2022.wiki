@@ -284,11 +284,11 @@ Visualize the entire workflow’s Directed Acyclic Graph.
 
 **Context**
 
-When working with real data, the alignment process is computationally expensive; fortunately, it can be parallelized very efficiently. We would like to make use of this property by parallelizing the alignment step in our workflow.
+When working with real data, the reads alignment process is computationally expensive; fortunately, it can be parallelized very efficiently. We would like to make use of this property by parallelizing the alignment step in our workflow.
 
 **Task**
 
-Add a threads directive to the alignment rule, and test its effect.
+Add a `threads` directive to the alignment rule and test its effect.
 
 **Details**
 
