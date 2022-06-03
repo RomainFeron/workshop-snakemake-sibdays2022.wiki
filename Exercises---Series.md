@@ -408,8 +408,8 @@ Update the workflow to make use of Conda environments. You can decide how to org
 
 **Details**
 
-* Create one or several conda environment files for your workflow
-* The tools to include in the environment are `bwa` (version 0.7.17), `samtools` (version 1.9), and `bcftools` (version 1.9)
+* Create one or several conda environment files for your workflow (you can get some inspiration from the conda environment file `workshop.yaml`)
+* The tools to include in the environment are `bwa` (version 0.7.17), `samtools` (version 1.15.1), `bcftools` (version 1.15.1), and Python (version 3.9.13)
 * Add a conda directive to all rules that use these tools
 
 **Relevant Wiki section**
