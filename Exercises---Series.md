@@ -348,7 +348,8 @@ Currently, the logs of each tool used in the workflow are output to the terminal
 
 **Task**
 
-Add a log directive to each rule.
+* Add a log directive to the bwa mem, samtools sort, and bcftools rules.
+* Remember how stdout and stderr are handled in pipes
 
 **Relevant Wiki section**
 
@@ -369,18 +370,23 @@ Implement a parameter in the config file to specify samples and associated read 
 **Details**
 
 * Add samples as named parameters in the config file; think about how to specify the path to read files
-* Modify the variant calling rule to use sample names from the config file
+* Modify the variant calling rule to use sample names from the config file (remember how named parameters are stored in the config dictionary)
 * Modify the alignment rule to get the path to the reads file for a sample from the config file
 
-**Relevant Wiki section**
+**Relevant Wiki sections**
 
-[Config files](Config-files)
+[Config files](Config-files), [Input functions](Functions-as-input-and-output-for-rules), [Wildcards](Wildcards)
 
 **Hints**
 
 <details>
   <summary>Implementing samples in the config file</summary>
-  <br/>There are several ways we could implement this parameter. Here, we recommend adding samples as named parameters with the path to the reads file as value: "<sample>: <path/to/reads/file.fastq>"
+  <br/>There are several ways we could implement this parameter. Here, we recommend adding samples as named parameters with the path to the reads file as value: "{sample}: {path/to/reads/file.fastq}"
+</details>
+
+<details>
+  <summary>Accessing sample names in the config dictionary</summary>
+  <br/>Named parameters are parsed as a dictionary with parameter names as keys and parameter values as values. By default, in Python, a simple iteration on a dictionary returns the keys.
 </details>
 
 <details>
