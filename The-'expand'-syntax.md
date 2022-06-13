@@ -64,6 +64,8 @@ rule aggregate:
         expand('results/sample_{number}_processed.tsv', number=numbers)
     output:
         'results/aggregate.txt'
+    shell:
+        'cat {input} > {output}'
 ```
 
 With these definitions, running snakemake with the target `results/aggregate.txt` will execute the rule `first_step` separately on the three input files `sample_1.txt`, `sample_2.txt`, `sample_3.txt`.
