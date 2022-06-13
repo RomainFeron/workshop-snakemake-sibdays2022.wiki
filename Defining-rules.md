@@ -49,7 +49,7 @@ rule first_step:
         'results/first_step.txt'
     shell:
         'cat {input} > {output};'  # Will be evaluated as "cat data/first_step_1.tsv data/first_step_2.tsv > results/first_step.txt"
-        'echo {input[0]}'  # Will be evaluated as "echo data/first_step_1.tsv"
+        'cat {input[0]}'  # Will be evaluated as "cat data/first_step_1.tsv"
 ```
 
 ***
