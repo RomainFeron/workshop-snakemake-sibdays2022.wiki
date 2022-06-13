@@ -48,8 +48,10 @@ rule first_step:
     output:
         'results/first_step.txt'
     shell:
-        'cat {input} > {output};'  # Will be evaluated as "cat data/first_step_1.tsv data/first_step_2.tsv > results/first_step.txt"
-        'cat {input[0]}'  # Will be evaluated as "cat data/first_step_1.tsv"
+        '''
+        cat {input} > {output}  # Will be evaluated as "cat data/first_step_1.tsv data/first_step_2.tsv > results/first_step.txt"
+        cat {input[0]}  # Will be evaluated as "cat data/first_step_1.tsv"
+        '''
 ```
 
 ***
@@ -66,8 +68,10 @@ rule first_step:
     output:
         'results/first_step.txt'
     shell:
-        'cat {input} > {output};'
-        'echo {input.sample_1}'
+        '''
+        cat {input} > {output}
+        echo {input.sample_1}
+        '''
 ```
 
 For more detailed information about defining rules, check the [relevant section](https://snakemake.readthedocs.io/en/v7.8.1/snakefiles/rules.html) in Snakemake's official documentation.
