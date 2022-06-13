@@ -15,7 +15,7 @@ rule first_step:
     input:
         first_step_input
     output:
-        'results/first_step.txt'
+        'results/first_step_{sample}.txt'
     shell:
         'cp {input} > {output}'
 ```
